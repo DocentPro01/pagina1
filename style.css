@@ -1,0 +1,103 @@
+*{
+    font-family: 'verdana';
+}
+body{
+    background-color: rgb(37, 85, 141);
+    margin: 0;
+}
+header{
+    display: flex;/*Permite que el contenido */
+    justify-content:space-between;/*Coloca los elementos en los bordes*/
+    align-items: center; /*Centrar verticalmente*/   
+
+}
+header{
+    padding: 10px;
+    background-color: rgb(250, 222, 215);
+    border-radius: 10px;
+    margin: 1%;
+}
+/*------------Texto--------------*/
+.titulo-principal{
+    margin: 0;
+    color: rgb(153, 131, 98);
+
+}
+.titulo-tarjetas{
+    background-color: azure;
+    margin: 10px;
+    padding: 10px 0px;
+    text-align: center;
+}
+.info-tarjetas{
+    margin: 10px;
+    padding: 10px;
+    text-align: justify;
+    background-color: rgb(255, 251, 246);
+}
+.enlace-iconos-tarjetas{
+    text-decoration: none;
+    color: aliceblue;
+}
+/*--------Contenedores----------*/
+.contenedor-tarjetas{
+    display: flex;
+    flex-wrap: wrap; /*Permite colocar los objetos*/
+    justify-content: center;
+    padding-bottom: 50px;
+
+}
+@media screen and (width <= 576px) {
+    .titulo-principal{
+        color: rgb(0, 153, 255);
+    }    
+    .contenedor-tarjetas{
+        justify-content: center;/*Centra los contenedores y recuerda que sigue habilitado el Display flex*/
+        margin: 0;/*se elimina el margen*/
+    }
+}
+
+.contenedor-icono-principal{
+    margin: 0;
+}
+.tarjetas{
+    background-color: #8cbae2;
+    margin: 25px;
+    padding: 1%;
+    border-radius: 9px;
+    width: 25%;
+}
+@media screen and (width <= 576px) {
+    .tarjetas{
+        width: 70%;
+        margin: 15px;
+        background-color: #b0fdbd;
+    }
+}
+.tarjetas:hover {
+    transform: translateY(20px); /*espacio que se desplazará (Negativo hacia arriba)*/
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+.contenedor-iconos{
+    margin: 0;
+    text-align: center;
+}
+/*Imágenes*/
+.icono-principal{
+    width: 50px;
+}
+.iconos-tarjetas{
+    width: 35%; /*Se acopla a la tarjeta, con el porcentaje*/
+}
+footer{
+    background-color: black;
+    padding: 0px;
+    position: fixed;
+    bottom: 0; /*Top*/
+    width: 100%;
+
+}
+.footer-texto{
+    color: azure;
+    text-align: center;
+}
